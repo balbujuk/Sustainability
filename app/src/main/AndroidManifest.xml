@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/logo_foreground"
+        android:label="@string/sustainability"
+        android:theme="@style/Theme.Bailasan"
+        tools:targetApi="35">
+
+        <!-- النشاط الرئيسي -->
+        <activity
+            android:name="com.example.bailasan.MainActivity"
+            android:exported="true"
+            tools:ignore="MissingClass">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- أنشطة أخرى -->
+        <activity
+            android:name=".Learn"
+            android:exported="false" />
+
+        <activity
+            android:name=".PlayActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

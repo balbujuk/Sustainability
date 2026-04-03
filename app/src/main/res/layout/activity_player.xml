@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- الشريط العلوي الأخضر -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:background="#4CAF50"
+            android:gravity="center_vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="112dp"
+                android:layout_height="96dp"
+                android:layout_marginStart="16dp"
+                android:adjustViewBounds="true"
+                app:srcCompat="@drawable/logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="صفحة اللعب"
+                android:textAlignment="center"
+                android:textColor="#101010"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:gravity="center"
+            android:text="الرجاء تعبأة جميع الاسئلة لمساعدتنا"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- السؤال 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. ما هو الهدف الرئيسي للاستدامة البيئية؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q1_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تقليل استهلاك الموارد الطبيعية"/>
+
+            <RadioButton
+                android:id="@+id/q1_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="زيادة إنتاج الوقود الأحفوري"/>
+
+            <RadioButton
+                android:id="@+id/q1_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="استنزاف المصادر الطبيعية"/>
+        </RadioGroup>
+
+        <!-- السؤال 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. أي من الخيارات التالية يعتبر مصدر طاقة متجددة؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q2_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الطاقة الشمسية"/>
+
+            <RadioButton
+                android:id="@+id/q2_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الفحم"/>
+
+            <RadioButton
+                android:id="@+id/q2_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="النفط"/>
+        </RadioGroup>
+
+        <!-- السؤال 3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. أي من المواد التالية تعتبر الأكثر ضررًا على البيئة عند التخلص منها؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q3_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الورق المعاد تدويره"/>
+
+            <RadioButton
+                android:id="@+id/q3_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="البلاستيك غير القابل للتحلل"/>
+
+            <RadioButton
+                android:id="@+id/q3_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="الزجاج"/>
+        </RadioGroup>
+
+        <!-- السؤال 4 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. ما هو أحد فوائد إعادة التدوير؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q4_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="زيادة تلوث الهواء"/>
+
+            <RadioButton
+                android:id="@+id/q4_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="استهلاك المزيد من الطاقة"/>
+
+            <RadioButton
+                android:id="@+id/q4_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تقليل النفايات والمحافظة على الموارد"/>
+        </RadioGroup>
+
+        <!-- السؤال 5 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. أي من العوامل التالية يساهم في التغير المناخي؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q5_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="انبعاثات الغازات الدفيئة"/>
+
+            <RadioButton
+                android:id="@+id/q5_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="زراعة الأشجار"/>
+
+            <RadioButton
+                android:id="@+id/q5_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="استخدام الطاقة المتجددة"/>
+        </RadioGroup>
+
+        <!-- السؤال 6 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. ما هو السبب الرئيسي لارتفاع مستوى سطح البحر؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q6_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="زيادة نسبة الأمطار"/>
+
+            <RadioButton
+                android:id="@+id/q6_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ذوبان الجليد القطبي"/>
+
+            <RadioButton
+                android:id="@+id/q6_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="التلوث البلاستيكي"/>
+        </RadioGroup>
+
+        <!-- السؤال 7 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. ما هو أفضل بديل للأكياس البلاستيكية للحفاظ على البيئة؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q7_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="أكياس النايلون"/>
+
+            <RadioButton
+                android:id="@+id/q7_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="أكياس الورق"/>
+
+            <RadioButton
+                android:id="@+id/q7_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="أكياس بلاستيكية معاد تدويرها جزئياً"/>
+        </RadioGroup>
+
+        <!-- السؤال 8 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8. ما هو التأثير الإيجابي للألواح الشمسية؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q8_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تقليل انبعاثات الكربون"/>
+
+            <RadioButton
+                android:id="@+id/q8_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="زيادة استهلاك الوقود الأحفوري"/>
+
+            <RadioButton
+                android:id="@+id/q8_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="زيادة تكلفة الكهرباء"/>
+        </RadioGroup>
+
+        <!-- السؤال 9 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="9. أي من الخيارات التالية يساعد في تقليل استهلاك المياه؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q9_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تشغيل غسالة الملابس بحمولة صغيرة"/>
+
+            <RadioButton
+                android:id="@+id/q9_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="استخدام تقنيات الري الحديثة"/>
+
+            <RadioButton
+                android:id="@+id/q9_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ترك الصنبور مفتوحًا أثناء غسل الأطباق"/>
+        </RadioGroup>
+
+        <!-- السؤال 10 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="10. لماذا تعتبر زراعة الأشجار مهمة للاستدامة؟"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_margin="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/options10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/q10_option1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="لأنها تساعد في امتصاص ثاني أكسيد الكربون"/>
+
+            <RadioButton
+                android:id="@+id/q10_option2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="لأنها تقلل من إنتاج الأكسجين"/>
+
+            <RadioButton
+                android:id="@+id/q10_option3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="لأنها تزيد من تلوث الهواء"/>
+        </RadioGroup>
+
+        <!-- نتيجة الاختبار -->
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/thankYouTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="شكرًا لإكمال الاختبار!"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>
